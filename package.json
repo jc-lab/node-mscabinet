@@ -27,7 +27,7 @@
   },
   "dependencies": {
     "wait-signal": "^1.0.4",
-    "zip-stream": "^2.1.2"
+    "zip-stream": "^7.0.2"
   },
   "repository": {
     "type": "git",
